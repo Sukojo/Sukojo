@@ -1,16 +1,16 @@
 # Hi there
 I'm Abdullah, a **Cybersecurity Student** @ [Howest](https://www.howest.be/) (Bruges, Belgium)  
-I've got a solid foundation in both **Offensive** & **Defensive** Cybersecurity, and I'm looking to grow my career into Drones, Robotics and OT Security.
+I've got a solid foundation in both **Offensive** & **Defensive** Cybersecurity, and I'm looking to grow my career into Drones, Robotics, OT and IoT Security.
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 - Hands-on experience across **Linux/Windows Administration**, **Active Directory**, **Cloud (Azure)**, **Pentesting**, ...
 - Multilingual: **Dutch, English, Urdu, Punjabi** (Fluent) | **French** (Intermediate)
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## Tech Stack & Skills
 
 ### Offensive Security
 * **Web Pentesting:** XSS, IDOR, SQLi, XXE, Burp Suite
@@ -27,5 +27,5 @@ I've got a solid foundation in both **Offensive** & **Defensive** Cybersecurity,
 
 ---
 
-## 🔗 Connect with Me
-* **LinkedIn:** https://www.linkedin.com/in/abdullah-shafaquet-56a87a339/
+## Connect with Me
+* **LinkedIn:** https://www.linkedin.com/in/abdullahshafaquet/
